@@ -209,9 +209,21 @@ const research = {
 const events = {
     upcoming: [
         {
-            title: "Clumpy Outflows from Super-Eddington Accreting Black Holes",
+            title: "Super-Eddington accretion onto seed BHs and accretion-driven clumpy outflows",
             type: "Colloquium talk @ Tohoku University",
             date: "Dec. 3rd",
+            url: "None"
+        },
+        {
+            title: "ASJ Spring Annual Meeting 2027",
+            type: "Participation", 
+            date: "March 08-11, 2027",
+            url: "None"
+        },
+        {
+            title: "BHJet Workshop 2027",
+            type: "Participation", 
+            date: "March 15-17, 2027",
             url: "None"
         },
     ],
