@@ -208,12 +208,7 @@ const research = {
 
 const events = {
     upcoming: [
-        {
-            title: "Super-Eddington accretion onto seed BHs and accretion-driven clumpy outflows",
-            type: "Colloquium talk @ Tohoku University",
-            date: "Dec. 3rd",
-            url: "None"
-        },
+
         {
             title: "ASJ Spring Annual Meeting 2027",
             type: "Participation", 
@@ -228,6 +223,14 @@ const events = {
         },
     ],
     past: [
+        {
+            title: "Super-Eddington accretion onto seed BHs and accretion-driven clumpy outflows",
+            event: "Colloquium talk",
+            type: "Colloquium talk @ Tohoku University",
+            date: "Dec. 3rd",
+            location: "Tohoku University, Sendai, Japan",
+            url: "None"
+        },
         {
             title: "The precedents and  descendants of JWST Overmassive Black Holes and Little Red Dots: a semi-analytical model for the coevolution between SMBHs and host galaxies",
             event: "EAS 2026",
